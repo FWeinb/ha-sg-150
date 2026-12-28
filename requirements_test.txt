@@ -1,4 +1,7 @@
 -r requirements.txt
 # Packages was not uploaded to 2026.11.0 yet.
 pytest-homeassistant==2026.11.0
+# Home Assistant pins this version but its package only requires >=4.0, and
+# the test plugin patches habluetooth internals that newer releases removed.
+habluetooth==7.1.2
 pytest-cov==7.1.0
